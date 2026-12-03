@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/nyfed-sofr-effr-markets-mcp",
+  "title": "NY Fed SOFR, EFFR & Markets MCP",
+  "description": "Live NY Fed SOFR, EFFR, OBFR reference rates, Treasury repo operations, and SOMA holdings.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/nyfed-sofr-effr-markets-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/nyfed-sofr-effr-markets-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nyfed-sofr-effr-markets-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
